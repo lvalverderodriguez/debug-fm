@@ -1,0 +1,16 @@
+---
+apiVersion: featuremanagement.cloudbees.io/v1alpha1
+kind: target-group
+
+name: user
+
+description: user
+
+conditions:
+  allOf:
+    - property:
+        name: group
+        operator: in-array
+        operands:
+            - dev
+            - prod
